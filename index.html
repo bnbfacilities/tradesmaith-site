@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tradesmaith</title>
+<meta name="claude:search" content="One-page coming-soon website for Tradesmaith, field service software for trade contractors such as HVAC, electrical, plumbing and roofing companies. Visitors read what the software does and switch between English and Spanish. Deep teal poster with an anvil, hammer and spark illustration and orange accents. Also a landing page or product teaser.">
+<meta name="description" content="Tradesmaith is field service software for trade contractors: dispatch, technician app, proposals, e-signatures, invoicing and maintenance contracts in one place. Built inside a working HVAC company. Early access in 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--deep:#0d353d;--deep2:#0a2a31;--spark:#ff5a1f;--sun:#ffb347;--paper:light-dark(#ffffff,#0f1d21);--ink:light-dark(#11201f,#e9f1f1);--mute:light-dark(#4a5d5f,#a9bcbd);--line:light-dark(#dbe5e6,#22383d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html[lang=es] .en,html[lang=en] .es{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#fff;padding:14px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 22px/1 Archivo,sans-serif}
+.logo b{color:var(--spark);font-weight:800}
+.logo i{font-style:normal;color:#8fd3dc}
+.lang{display:flex;border:1px solid #ffffff55;border-radius:999px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;min-width:48px;min-height:40px;text-align:center;font:600 14px Inter,sans-serif;color:#fff}
+.lang button[aria-pressed=true]{background:#fff;color:var(--deep)}
+.lang button:focus-visible{outline:2px solid var(--sun);outline-offset:-4px}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Tradesmaith">
+      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="2" y="2" width="60" height="60" rx="14" fill="#ff5a1f"/>
+        <path d="M14 38h30l6-6h4v6l-6 4H44l2 8H22l2-8h-6z" fill="#0d353d"/>
+        <rect x="26" y="12" width="18" height="8" rx="2" fill="#fff" transform="rotate(-25 35 16)"/>
+        <rect x="33" y="17" width="4" height="16" rx="2" fill="#fff" transform="rotate(-25 35 25)"/>
+        <circle cx="20" cy="28" r="2" fill="#fff"/><circle cx="15" cy="22" r="1.5" fill="#ffd7a8"/>
+      </svg>
+      <span><i>tradesm</i><b>ai</b><i>th</i></span>
+    </a>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="btn-en" type="button" aria-pressed="true">EN</button>
+      <button id="btn-es" type="button" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--deep),var(--deep2));color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero p{font-size:17px;max-width:34em;color:#d6e6e7}
+.tag{display:inline-block;background:var(--spark);color:#fff;font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+.trades{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.trades li{border:1px solid #ffffff40;border-radius:999px;padding:6px 14px;font-size:14px}
+.trades li.on{background:#fff;color:var(--deep);font-weight:600}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1;max-width:440px;margin:0 auto}}
+</style>
+<section class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag"><span class="en">Early access in 2027</span><span class="es">Acceso anticipado en 2027</span></span>
+      <h1><span class="en">The workshop software for trade contractors</span><span class="es">El software de taller para contratistas de oficios</span></h1>
+      <p><span class="en">Tradesmaith runs the whole job in one place: the call, the dispatch, the technician in the field, the proposal, the signature and the invoice. Built and proven inside a working HVAC company, made to fit the tools you already use.</span><span class="es">Tradesmaith gestiona todo el trabajo en un solo lugar: la llamada, el despacho, el técnico en campo, la propuesta, la firma y la factura. Creado y probado dentro de una empresa de HVAC en operación, y pensado para adaptarse a las herramientas que ya usa.</span></p>
+      <ul class="trades">
+        <li class="on">HVAC</li>
+        <li><span class="en">Electrical</span><span class="es">Electricidad</span></li>
+        <li><span class="en">Plumbing</span><span class="es">Plomería</span></li>
+        <li><span class="en">Roofing</span><span class="es">Techos</span></li>
+        <li><span class="en">More trades</span><span class="es">Más oficios</span></li>
+      </ul>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 480 400" role="img" aria-label="Hammer striking an anvil with sparks, connected to trade tools">
+        <defs>
+          <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient>
+          <linearGradient id="iron" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b7378"/><stop offset="1" stop-color="#2c3f43"/></linearGradient>
+          <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff8a3d" stop-opacity=".55"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="240" cy="200" r="190" fill="#ffffff" opacity=".04"/>
+        <g stroke="#ffffff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 6" fill="none">
+          <path d="M240 200 L78 82"/><path d="M240 200 L404 82"/><path d="M240 200 L66 318"/><path d="M240 200 L414 318"/>
+        </g>
+        <g font-family="Inter,sans-serif" font-size="13" fill="#fff" text-anchor="middle">
+          <g transform="translate(78 82)"><circle r="34" fill="#134a54" stroke="#fff" stroke-opacity=".5"/><path d="M-12 8 l14 -14 a8 8 0 1 1 6 6 l-14 14z" fill="#fff"/><text y="52">HVAC</text></g>
+          <g transform="translate(404 82)"><circle r="34" fill="#134a54" stroke="#fff" stroke-opacity=".5"/><path d="M4 -16 L-10 4 H0 L-4 16 L10 -4 H0z" fill="#ffd166"/><text y="52" class="en">Electrical</text><text y="52" class="es">Electricidad</text></g>
+          <g transform="translate(66 318)"><circle r="34" fill="#134a54" stroke="#fff" stroke-opacity=".5"/><path d="M-14 -6 h16 v-6 h8 v16 h-8 v-4 h-8 v14 h-8z" fill="#9fd8e0"/><text y="52" class="en">Plumbing</text><text y="52" class="es">Plomería</text></g>
+          <g transform="translate(414 318)"><circle r="34" fill="#134a54" stroke="#fff" stroke-opacity=".5"/><path d="M-16 6 L0 -10 L16 6 v10 h-32z" fill="#ff9a6b"/><rect x="-4" y="6" width="8" height="10" fill="#134a54"/><text y="52" class="en">Roofing</text><text y="52" class="es">Techos</text></g>
+        </g>
+        <circle cx="240" cy="190" r="110" fill="url(#halo)"/>
+        <ellipse cx="240" cy="292" rx="120" ry="12" fill="#000" opacity=".25"/>
+        <path d="M150 196 h150 c26 0 42 -10 56 -24 h18 v18 c-14 16 -34 26 -56 28 l-10 0 v8 c0 8 -6 14 -14 14 h-10 l12 46 h-92 l12 -46 h-12 c-28 0 -54 -18 -54 -44z" fill="url(#iron)"/>
+        <path d="M150 196 h150 c26 0 42 -10 56 -24 h18" fill="none" stroke="#a9c2c6" stroke-width="3" stroke-linecap="round"/>
+        <g transform="rotate(-28 262 120)">
+          <rect x="226" y="88" width="76" height="34" rx="6" fill="#dfe8ea"/>
+          <rect x="226" y="88" width="76" height="10" rx="5" fill="#ffffff"/>
+          <rect x="256" y="120" width="14" height="86" rx="6" fill="#ff5a1f"/>
+        </g>
+        <g fill="url(#glow)">
+          <circle cx="214" cy="178" r="6"/><circle cx="196" cy="160" r="4"/><circle cx="186" cy="184" r="3"/><circle cx="206" cy="142" r="3"/><circle cx="176" cy="166" r="2.5"/>
+          <path d="M226 186 l-40 -22 l46 14z"/><path d="M222 184 l-30 -40 l38 32z"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat h2{font-size:clamp(28px,3.6vw,40px);max-width:20em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:32px}
+.card{border-top:3px solid var(--deep);padding-top:16px}
+html[data-theme=dark] .card,html:not([data-theme]) .card{border-top-color:light-dark(var(--deep),#3d7f8a)}
+.card h3{font-size:20px;margin-bottom:6px}
+.card p{margin:0;color:var(--mute)}
+.soon{font-size:13px;font-weight:600;color:var(--spark);margin-left:6px}
+</style>
+<section class="feat band">
+  <div class="wrap">
+    <h2><span class="en">Everything a service company runs on, connected</span><span class="es">Todo lo que mueve a una empresa de servicios, conectado</span></h2>
+    <div class="grid">
+      <div class="card"><h3><span class="en">Dispatch board</span><span class="es">Tablero de despacho</span></h3><p><span class="en">Work orders, scheduling and the day's route for every technician on one screen.</span><span class="es">Órdenes de trabajo, agenda y la ruta del día de cada técnico en una sola pantalla.</span></p></div>
+      <div class="card"><h3><span class="en">Technician app</span><span class="es">App para técnicos</span></h3><p><span class="en">Job details, photos and equipment data in the field. AI reads the equipment tag from a photo.</span><span class="es">Detalles del trabajo, fotos y datos del equipo en campo. La IA lee la placa del equipo desde una foto.</span></p></div>
+      <div class="card"><h3><span class="en">Proposals and e-signatures</span><span class="es">Propuestas y firma electrónica</span></h3><p><span class="en">Professional proposals sent for signature; an accepted proposal turns into a job and a deposit invoice.</span><span class="es">Propuestas profesionales enviadas para firma; una propuesta aceptada se convierte en trabajo y factura de anticipo.</span></p></div>
+      <div class="card"><h3><span class="en">Invoicing and accounting sync</span><span class="es">Facturación y sincronización contable</span></h3><p><span class="en">Invoices built from the finished work order and kept in sync with QuickBooks Online.</span><span class="es">Facturas generadas desde la orden de trabajo terminada y sincronizadas con QuickBooks Online.</span></p></div>
+      <div class="card"><h3><span class="en">Maintenance contracts</span><span class="es">Contratos de mantenimiento</span></h3><p><span class="en">Service agreements with visits planned by area, so technicians drive less and do more.</span><span class="es">Contratos de servicio con visitas planificadas por zona, para que los técnicos manejen menos y trabajen más.</span></p></div>
+      <div class="card"><h3><span class="en">AI voice assistant</span><span class="es">Asistente de voz con IA</span><span class="soon"><span class="en">In testing</span><span class="es">En pruebas</span></span></h3><p><span class="en">Follow-up calls after the job and visit scheduling by phone, in English and Spanish.</span><span class="es">Llamadas de seguimiento después del trabajo y agenda de visitas por teléfono, en inglés y español.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.why{background:var(--deep);color:#fff}
+.why h2{font-size:clamp(28px,3.6vw,40px)}
+.pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px;margin-top:28px}
+.pts div{border-left:3px solid var(--spark);padding-left:16px}
+.pts h3{font-size:22px;margin-bottom:8px}
+.pts p{margin:0;color:#d6e6e7}
+</style>
+<section class="why band">
+  <div class="wrap">
+    <h2><span class="en">Forged on real jobs</span><span class="es">Forjado en trabajos reales</span></h2>
+    <div class="pts">
+      <div><h3><span class="en">Fits your tools</span><span class="es">Se adapta a sus herramientas</span></h3><p><span class="en">Accounting, email and e-signature are swappable connectors. Your team keeps working with the systems it already knows.</span><span class="es">Contabilidad, correo y firma electrónica son conectores intercambiables. Su equipo sigue trabajando con los sistemas que ya conoce.</span></p></div>
+      <div><h3><span class="en">AI helps, never blocks</span><span class="es">La IA ayuda, nunca bloquea</span></h3><p><span class="en">AI speeds up the routine work, but dispatching, work orders and invoicing keep running even without it.</span><span class="es">La IA agiliza el trabajo de rutina, pero el despacho, las órdenes de trabajo y la facturación siguen funcionando aun sin ella.</span></p></div>
+      <div><h3><span class="en">Built by a contractor</span><span class="es">Hecho por un contratista</span></h3><p><span class="en">Designed and used every day inside a South Florida HVAC company, for small and growing teams.</span><span class="es">Diseñado y usado a diario dentro de una empresa de HVAC del sur de Florida, para equipos pequeños y en crecimiento.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.next h2{font-size:clamp(28px,3.6vw,40px)}
+.next .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.next p{color:var(--mute);max-width:34em}
+.box{background:var(--spark);color:#fff;border-radius:16px;padding:28px}
+.box h3{font-size:24px;margin-bottom:8px}
+.box p{color:#fff;margin:0}
+.box .mail{margin-top:14px;font-weight:600}
+.box a{color:#fff;text-underline-offset:3px}
+@media(max-width:760px){.next .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="next band">
+  <div class="wrap">
+    <div>
+      <h2><span class="en">More is on the way</span><span class="es">Viene mucho más</span></h2>
+      <p><span class="en">Tradesmaith is in its final stage of development. A full website with product tours, pricing and onboarding details is coming soon. Switching from another system? Import tools are being prepared.</span><span class="es">Tradesmaith está en su etapa final de desarrollo. Pronto llegará un sitio completo con recorridos del producto, precios y detalles de incorporación. ¿Viene de otro sistema? Estamos preparando herramientas de importación.</span></p>
+    </div>
+    <div class="box">
+      <h3><span class="en">Early access 2027</span><span class="es">Acceso anticipado 2027</span></h3>
+      <p><span class="en">The first trade companies will join in 2027, each with a guided switchover.</span><span class="es">Las primeras empresas de oficios se unirán en 2027, cada una con una transición guiada.</span></p>
+      <p class="mail"><span class="en">Interested? Write to us:</span><span class="es">¿Le interesa? Escríbanos:</span> <a href="mailto:info@tradesmaith.com">info@tradesmaith.com</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep2);color:#a9c4c7;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Tradesmaith</span>
+    <span>tradesmaith.com</span>
+  </div>
+</footer>
+
+<script>
+{
+  const root = document.documentElement;
+  const set = (l) => {
+    root.lang = l;
+    document.getElementById('btn-en').setAttribute('aria-pressed', l === 'en');
+    document.getElementById('btn-es').setAttribute('aria-pressed', l === 'es');
+    try { localStorage.setItem('ts-lang', l); } catch (e) {}
+  };
+  let start = 'en';
+  try { start = localStorage.getItem('ts-lang') || ((navigator.language || '').startsWith('es') ? 'es' : 'en'); } catch (e) {}
+  set(start);
+  document.getElementById('btn-en').addEventListener('click', () => set('en'));
+  document.getElementById('btn-es').addEventListener('click', () => set('es'));
+}
+</script>
+</body>
+</html>
